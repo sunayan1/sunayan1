@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Hate Speech Detection on Romanized Nepali<br>🌱 I’m currently learning AI/ML, Blockchain and CyberSecurity. <br>
+🔭 I’m currently exploring QuantRAG, using quantum's entanglement for similarity search.<br>🌱 I’m currently learning Quantum, AI/ML. <br>
 
 
 ## 🌐 Socials:
